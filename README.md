@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0238-product-of-array-except-self) |
+| [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0724-find-pivot-index) |
 | [0804-unique-morse-code-words](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0804-unique-morse-code-words) |
@@ -98,9 +99,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Suba2512/My-Leetcode-journey/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Matrix
 |  |
 | ------- |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Suba2512/My-Leetcode-journey/tree/master/2545-sort-the-students-by-their-kth-score) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
