@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [0238-product-of-array-except-self](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0238-product-of-array-except-self) |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3693-climbing-stairs-ii](https://github.com/Suba2512/My-Leetcode-journey/tree/master/3693-climbing-stairs-ii) |
 ## Sliding Window
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
