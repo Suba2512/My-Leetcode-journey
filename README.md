@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0724-find-pivot-index) |
 | [0804-unique-morse-code-words](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0804-unique-morse-code-words) |
 | [0875-koko-eating-bananas](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0875-koko-eating-bananas) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0875-koko-eating-bananas) |
 ## Sorting
 |  |
