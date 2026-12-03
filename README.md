@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0069-sqrtx) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suba2512/My-Leetcode-journey/tree/master/1248-count-number-of-nice-subarrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2485-find-the-pivot-integer](https://github.com/Suba2512/My-Leetcode-journey/tree/master/2485-find-the-pivot-integer) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0069-sqrtx) |
 | [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0875-koko-eating-bananas) |
@@ -141,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
