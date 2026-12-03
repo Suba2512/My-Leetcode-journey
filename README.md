@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0724-find-pivot-index) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suba2512/My-Leetcode-journey/tree/master/1248-count-number-of-nice-subarrays) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
+| [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3693-climbing-stairs-ii](https://github.com/Suba2512/My-Leetcode-journey/tree/master/3693-climbing-stairs-ii) |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0035-search-insert-position) |
+| [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0875-koko-eating-bananas) |
 ## Sorting
@@ -129,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0134-gas-station) |
+| [0410-split-array-largest-sum](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0763-partition-labels) |
