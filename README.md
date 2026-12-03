@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0134-gas-station) |
 | [0238-product-of-array-except-self](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0238-product-of-array-except-self) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Suba2512/My-Leetcode-journey/tree/master/0875-koko-eating-bananas) |
 ## Sorting
